@@ -1,105 +1,119 @@
-<?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<svg
-   version="1.2"
-   width="85.395309mm"
-   height="85.424545mm"
-   viewBox="10252 3749 8539.5306 8542.4547"
-   preserveAspectRatio="xMidYMid"
-   fill-rule="evenodd"
-   stroke-width="28.222"
-   stroke-linejoin="round"
-   xml:space="preserve"
-   id="svg194"
-   xmlns="http://www.w3.org/2000/svg"
-   xmlns:svg="http://www.w3.org/2000/svg">
- <defs
-   class="EmbeddedBulletChars"
-   id="defs10" />
- 
-<g
-   id="g203"
-   transform="matrix(1,0,0,0.94155252,10511.603,-165.50257)"><g
-     style="fill-rule:evenodd;stroke-width:28.222;stroke-linejoin:round"
-     id="g202"
-     transform="matrix(0.72057469,0,0,0.7655669,101.40453,2244.3457)"><g
-       class="Page"
-       id="g12">
-  <use
-   href="#bo-id2"
-   id="use10" />
-  <g
-   class="com.sun.star.drawing.ClosedBezierShape"
-   id="g11">
-   <g
-   id="id3">
-    <rect
-   class="BoundingBox"
-   stroke="none"
-   fill="none"
-   x="-501"
-   y="2499"
-   width="11851"
-   height="11851"
-   id="rect10" />
-    <path
-   fill="#729fcf"
-   stroke="none"
-   d="m 5425,14348 h 3384 c 1402,0 2539,-1137 2539,-2539 V 5040 C 11348,3637 10211,2500 8809,2500 H 2040 C 637,2500 -500,3637 -500,5040 v 6769 c 0,1402 1137,2539 2540,2539 z"
-   id="path11" />
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.2" width="86mm" height="86mm" viewBox="0 0 8539 8541" preserveAspectRatio="xMidYMid" fill-rule="evenodd" stroke-width="28.222" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg" xmlns:ooo="http://xml.openoffice.org/svg/export" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:presentation="http://sun.com/xmlns/staroffice/presentation" xmlns:smil="http://www.w3.org/2001/SMIL20/" xmlns:anim="urn:oasis:names:tc:opendocument:xmlns:animation:1.0" xmlns:svg="urn:oasis:names:tc:opendocument:xmlns:svg-compatible:1.0" xml:space="preserve">
+ <defs class="EmbeddedBulletChars">
+  <g id="bullet-char-template-57356" transform="scale(0.00048828125,-0.00048828125)">
+   <path d="M 580,1141 L 1163,571 580,0 -4,571 580,1141 Z"/>
+  </g>
+  <g id="bullet-char-template-57354" transform="scale(0.00048828125,-0.00048828125)">
+   <path d="M 8,1128 L 1137,1128 1137,0 8,0 8,1128 Z"/>
+  </g>
+  <g id="bullet-char-template-10146" transform="scale(0.00048828125,-0.00048828125)">
+   <path d="M 174,0 L 602,739 174,1481 1456,739 174,0 Z M 1358,739 L 309,1346 659,739 1358,739 Z"/>
+  </g>
+  <g id="bullet-char-template-10132" transform="scale(0.00048828125,-0.00048828125)">
+   <path d="M 2015,739 L 1276,0 717,0 1260,543 174,543 174,936 1260,936 717,1481 1274,1481 2015,739 Z"/>
+  </g>
+  <g id="bullet-char-template-10007" transform="scale(0.00048828125,-0.00048828125)">
+   <path d="M 0,-2 C -7,14 -16,27 -25,37 L 356,567 C 262,823 215,952 215,954 215,979 228,992 255,992 264,992 276,990 289,987 310,991 331,999 354,1012 L 381,999 492,748 772,1049 836,1024 860,1049 C 881,1039 901,1025 922,1006 886,937 835,863 770,784 769,783 710,716 594,584 L 774,223 C 774,196 753,168 711,139 L 727,119 C 717,90 699,76 672,76 641,76 570,178 457,381 L 164,-76 C 142,-110 111,-127 72,-127 30,-127 9,-110 8,-76 1,-67 -2,-52 -2,-32 -2,-23 -1,-13 0,-2 Z"/>
+  </g>
+  <g id="bullet-char-template-10004" transform="scale(0.00048828125,-0.00048828125)">
+   <path d="M 285,-33 C 182,-33 111,30 74,156 52,228 41,333 41,471 41,549 55,616 82,672 116,743 169,778 240,778 293,778 328,747 346,684 L 369,508 C 377,444 397,411 428,410 L 1163,1116 C 1174,1127 1196,1133 1229,1133 1271,1133 1292,1118 1292,1087 L 1292,965 C 1292,929 1282,901 1262,881 L 442,47 C 390,-6 338,-33 285,-33 Z"/>
+  </g>
+  <g id="bullet-char-template-9679" transform="scale(0.00048828125,-0.00048828125)">
+   <path d="M 813,0 C 632,0 489,54 383,161 276,268 223,411 223,592 223,773 276,916 383,1023 489,1130 632,1184 813,1184 992,1184 1136,1130 1245,1023 1353,916 1407,772 1407,592 1407,412 1353,268 1245,161 1136,54 992,0 813,0 Z"/>
+  </g>
+  <g id="bullet-char-template-8226" transform="scale(0.00048828125,-0.00048828125)">
+   <path d="M 346,457 C 273,457 209,483 155,535 101,586 74,649 74,723 74,796 101,859 155,911 209,963 273,989 346,989 419,989 480,963 531,910 582,859 608,796 608,723 608,648 583,586 532,535 482,483 420,457 346,457 Z"/>
+  </g>
+  <g id="bullet-char-template-8211" transform="scale(0.00048828125,-0.00048828125)">
+   <path d="M -4,459 L 1135,459 1135,606 -4,606 -4,459 Z"/>
+  </g>
+  <g id="bullet-char-template-61548" transform="scale(0.00048828125,-0.00048828125)">
+   <path d="M 173,740 C 173,903 231,1043 346,1159 462,1274 601,1332 765,1332 928,1332 1067,1274 1183,1159 1299,1043 1357,903 1357,740 1357,577 1299,437 1183,322 1067,206 928,148 765,148 601,148 462,206 346,322 231,437 173,577 173,740 Z"/>
+  </g>
+ </defs>
+ <g class="Page">
+  <use href="#bo-id2"/>
+  <g class="Group">
+   <g class="com.sun.star.drawing.ClosedBezierShape">
+    <g id="id3">
+     <rect class="BoundingBox" stroke="none" fill="none" x="0" y="0" width="8539" height="8541"/>
+     <path fill="rgb(114,159,207)" stroke="none" d="M 4270,8539 L 6707,8539 C 7717,8539 8537,7719 8537,6709 L 8537,1831 C 8537,820 7717,1 6707,1 L 1831,1 C 820,1 1,820 1,1831 L 1,6709 C 1,7719 820,8539 1831,8539 L 4270,8539 Z "/>
+    </g>
+   </g>
+   <g class="com.sun.star.drawing.ClosedBezierShape">
+    <g id="id4">
+     <rect class="BoundingBox" stroke="none" fill="none" x="2182" y="1223" width="4899" height="5589"/>
+     <path fill="rgb(0,166,117)" stroke="none" d="M 5465,5116 C 5120,5590 4334,6160 3822,6398 3630,6486 3594,6533 3370,6617 3319,6636 3198,6700 3135,6720 2855,6812 2525,6874 2430,6704 2277,6434 2166,5638 2184,5068 2205,4498 2379,3841 2772,3290 3165,2739 3955,2096 4491,1888 4702,1806 5112,1614 5585,1501 6196,1356 6946,1232 7001,1230 7009,1230 7012,1229 7024,1228 7050,1226 7081,1220 7079,1225 7074,1237 7063,1247 7057,1259 7049,1267 7046,1276 7042,1284 6940,1485 6845,1903 6718,2344 6693,2436 6652,2565 6625,2655 6532,2975 6437,3254 6374,3446 6220,3926 5864,4570 5465,5116 Z "/>
+    </g>
+   </g>
+   <g class="com.sun.star.drawing.ClosedBezierShape">
+    <g id="id5">
+     <rect class="BoundingBox" stroke="none" fill="none" x="2265" y="6603" width="294" height="1233"/>
+     <path fill="rgb(0,166,117)" stroke="none" d="M 2553,7219 C 2553,7382 2559,7620 2532,7736 2506,7851 2449,7834 2411,7834 2373,7834 2309,7842 2282,7727 2256,7611 2269,7382 2269,7219 2269,7056 2263,6814 2289,6699 2316,6584 2373,6605 2411,6605 2449,6605 2515,6608 2542,6723 2568,6839 2553,7056 2553,7219 Z "/>
+    </g>
+   </g>
+   <g class="Group">
+    <g class="com.sun.star.drawing.PolyPolygonShape">
+     <g id="id6">
+      <rect class="BoundingBox" stroke="none" fill="none" x="2949" y="4894" width="817" height="754"/>
+      <path fill="rgb(0,0,0)" stroke="none" d="M 2949,5553 L 3665,4894 3765,4986 3049,5646 2949,5553 Z "/>
+     </g>
+    </g>
+    <g class="com.sun.star.drawing.ClosedBezierShape">
+     <g id="id7">
+      <rect class="BoundingBox" stroke="none" fill="none" x="3635" y="4871" width="156" height="144"/>
+      <path fill="rgb(0,0,0)" stroke="none" d="M 3762,4989 L 3762,4989 C 3752,4998 3740,5006 3726,5010 3713,5014 3700,5014 3687,5012 3674,5010 3662,5004 3653,4996 L 3653,4996 3653,4996 C 3645,4988 3639,4978 3637,4966 3634,4953 3635,4940 3640,4928 3644,4916 3652,4905 3663,4896 L 3663,4896 3663,4896 C 3672,4887 3685,4880 3699,4875 3712,4871 3725,4871 3738,4873 3750,4875 3762,4881 3770,4888 L 3770,4888 3770,4888 C 3780,4897 3786,4908 3789,4919 3791,4931 3789,4944 3785,4956 3781,4968 3772,4980 3762,4989 L 3712,4942 3762,4989 Z "/>
+     </g>
+    </g>
+    <g class="com.sun.star.drawing.ClosedBezierShape">
+     <g id="id8">
+      <rect class="BoundingBox" stroke="none" fill="none" x="2921" y="5529" width="156" height="144"/>
+      <path fill="rgb(0,0,0)" stroke="none" d="M 3049,5647 L 3049,5647 3049,5647 C 3038,5657 3026,5663 3013,5667 3000,5671 2985,5672 2972,5670 2960,5668 2949,5662 2940,5654 L 2940,5654 2940,5654 C 2931,5646 2925,5635 2923,5623 2921,5612 2922,5599 2926,5587 2930,5575 2938,5564 2948,5554 L 2948,5554 2948,5554 C 2959,5544 2971,5538 2984,5533 2998,5529 3012,5528 3024,5531 3037,5534 3048,5539 3057,5547 L 3057,5547 3057,5547 C 3066,5556 3072,5566 3074,5577 3076,5589 3076,5602 3071,5615 3066,5627 3059,5637 3049,5647 L 2998,5601 3049,5647 Z "/>
+     </g>
+    </g>
+   </g>
+   <g class="Group">
+    <g class="com.sun.star.drawing.PolyPolygonShape">
+     <g id="id9">
+      <rect class="BoundingBox" stroke="none" fill="none" x="3696" y="3645" width="836" height="732"/>
+      <path fill="rgb(0,0,0)" stroke="none" d="M 3696,4280 L 4433,3646 4530,3742 3794,4376 3696,4280 Z "/>
+     </g>
+    </g>
+    <g class="com.sun.star.drawing.ClosedBezierShape">
+     <g id="id10">
+      <rect class="BoundingBox" stroke="none" fill="none" x="4402" y="3624" width="156" height="144"/>
+      <path fill="rgb(0,0,0)" stroke="none" d="M 4528,3744 L 4528,3744 C 4517,3753 4504,3759 4491,3763 4477,3767 4464,3767 4451,3765 4438,3762 4427,3756 4419,3748 L 4419,3748 4419,3748 C 4410,3739 4405,3728 4403,3716 4401,3705 4403,3691 4407,3680 4412,3668 4420,3657 4431,3647 L 4431,3647 4431,3647 C 4441,3639 4455,3632 4468,3628 4481,3624 4495,3624 4507,3627 4520,3630 4530,3636 4540,3645 L 4540,3645 4540,3645 C 4548,3653 4554,3664 4556,3676 4558,3688 4556,3700 4552,3712 4546,3724 4538,3735 4528,3744 L 4479,3696 4528,3744 Z "/>
+     </g>
+    </g>
+    <g class="com.sun.star.drawing.ClosedBezierShape">
+     <g id="id11">
+      <rect class="BoundingBox" stroke="none" fill="none" x="3667" y="4258" width="156" height="144"/>
+      <path fill="rgb(0,0,0)" stroke="none" d="M 3792,4377 L 3792,4377 3792,4377 C 3782,4386 3770,4394 3756,4397 3743,4400 3729,4401 3716,4398 3704,4395 3693,4389 3684,4380 L 3684,4380 3684,4380 C 3675,4372 3670,4361 3668,4349 3666,4337 3668,4325 3673,4313 3678,4301 3686,4290 3696,4281 L 3696,4281 3696,4281 C 3706,4272 3719,4266 3732,4262 3746,4258 3760,4258 3773,4261 3785,4263 3796,4270 3804,4278 L 3804,4278 3804,4278 C 3813,4286 3818,4297 3820,4309 3822,4321 3821,4333 3816,4346 3811,4357 3803,4369 3793,4377 L 3744,4329 3792,4377 Z "/>
+     </g>
+    </g>
+   </g>
+   <g class="Group">
+    <g class="com.sun.star.drawing.PolyPolygonShape">
+     <g id="id12">
+      <rect class="BoundingBox" stroke="none" fill="none" x="4701" y="2390" width="828" height="740"/>
+      <path fill="rgb(0,0,0)" stroke="none" d="M 4701,3034 L 5430,2391 5528,2486 4799,3129 4701,3034 Z "/>
+     </g>
+    </g>
+    <g class="com.sun.star.drawing.ClosedBezierShape">
+     <g id="id13">
+      <rect class="BoundingBox" stroke="none" fill="none" x="5399" y="2370" width="156" height="142"/>
+      <path fill="rgb(0,0,0)" stroke="none" d="M 5525,2488 L 5525,2488 C 5515,2498 5502,2504 5490,2507 5476,2511 5462,2512 5449,2509 5437,2507 5426,2501 5417,2493 L 5417,2493 5417,2493 C 5408,2484 5402,2474 5400,2462 5398,2450 5400,2438 5405,2425 5409,2413 5418,2402 5427,2393 L 5427,2393 5427,2393 C 5438,2384 5450,2376 5464,2373 5477,2369 5491,2369 5504,2372 5516,2375 5527,2380 5536,2389 L 5536,2389 5536,2389 C 5545,2396 5550,2408 5552,2419 5555,2431 5553,2443 5549,2455 5544,2468 5536,2479 5526,2488 L 5477,2441 5525,2488 Z "/>
+     </g>
+    </g>
+    <g class="com.sun.star.drawing.ClosedBezierShape">
+     <g id="id14">
+      <rect class="BoundingBox" stroke="none" fill="none" x="4672" y="3012" width="156" height="143"/>
+      <path fill="rgb(0,0,0)" stroke="none" d="M 4798,3131 L 4798,3131 4798,3131 C 4788,3139 4775,3146 4762,3150 4749,3154 4735,3155 4723,3152 4710,3149 4698,3143 4690,3135 L 4690,3135 4690,3135 C 4682,3127 4676,3116 4673,3105 4671,3093 4672,3079 4677,3068 4682,3056 4690,3045 4701,3035 L 4701,3035 4701,3035 C 4711,3026 4724,3019 4737,3015 4751,3011 4764,3011 4776,3014 4790,3017 4801,3022 4809,3030 L 4809,3030 4809,3030 C 4817,3039 4823,3049 4826,3061 4828,3073 4827,3086 4822,3098 4817,3110 4809,3121 4798,3131 L 4750,3082 4798,3131 Z "/>
+     </g>
+    </g>
    </g>
   </g>
- </g></g><path
-     id="path194"
-     style="fill:#00a675;fill-opacity:1;stroke-width:746.707;paint-order:markers stroke fill"
-     d="M 4683.2,9070.6759 C 4349.508,9583.0136 3658.283,10275.726 3226.281,10602.9 c -161.895,122.61 -195.704,173.411 -381.571,297.33 -43.597,29.067 -146.607,112.711 -198.263,144.889 -230.705,143.712 -496.719,269.829 -548.972,131.738 -83.039,-219.448 -63.585,-937.041 27.523,-1471.2384 91.106,-534.1979 315.765,-1181.2899 696.827,-1774.8323 381.063,-593.5423 1083.561,-1355.599 1531.357,-1660.7977 175.349,-119.5099 521.056,-382.8272 906.9104,-585.9411 496.89,-261.564 1099.515,-532.3751 1142.757,-545.6042 6.45,-1.9735 9.159,-3.2672 18.09,-6.4603 20.792,-7.4317 46.163,-19.8955 43.94,-14.6509 -6.389,12.4826 -15.805,23.9719 -22.383,36.3379 -6.733,9.2193 -10.728,18.4218 -14.802,26.3668 -106.98,208.6331 -237.248,616.8193 -394.524,1052.898 -32.615,90.4326 -81.241,219.4709 -114.012,308.6597 -116.374,316.7248 -227.723,595.7242 -302.28,788.0846 -185.17,477.7444 -548.731,1149.9662 -933.6784,1740.9968 z" /><path
-     id="path195"
-     style="fill:#00a675;fill-opacity:1;stroke-width:746.707;paint-order:markers stroke fill"
-     d="m 2293.566,11827.513 c 0,173.153 6.064,425.743 -20.606,548.181 -26.67,122.439 -83.89,104.695 -121.607,104.696 -37.717,0 -101.953,8.39 -128.624,-114.048 -26.67,-122.439 -13.59,-365.675 -13.59,-538.829 0,-173.154 -6.064,-430.423 20.606,-552.861 26.67,-122.439 83.891,-100.018 121.608,-100.017 37.717,0 104.292,3.305 130.962,125.743 26.67,122.439 11.251,353.981 11.251,527.135 z" /><g
-     id="g197"
-     transform="matrix(0.54674127,0.7941838,-0.81487744,0.53285691,3620.526,-3679.4051)"
-     style="fill:#000000;fill-opacity:1"><rect
-       style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:26.4583;stroke-linecap:round;stroke-linejoin:bevel;stroke-dasharray:none;stroke-opacity:1;paint-order:markers stroke fill"
-       id="rect196"
-       width="1017.2947"
-       height="147.33232"
-       x="-8773.8984"
-       y="11109.954"
-       transform="rotate(-90.295018)" /><path
-       style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:22.6738;stroke-linecap:round;stroke-linejoin:bevel;stroke-dasharray:none;stroke-opacity:1;paint-order:markers stroke fill"
-       id="path196"
-       d="m 11297.067,7702.1255 a 73.666168,82.874435 0 0 1 -73.625,82.8744 73.666168,82.874435 0 0 1 -73.708,-82.7812 73.666168,82.874435 0 0 1 73.542,-82.9675 73.666168,82.874435 0 0 1 73.79,82.6878 l -73.666,0.1865 z" /><path
-       style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:22.6738;stroke-linecap:round;stroke-linejoin:bevel;stroke-dasharray:none;stroke-opacity:1;paint-order:markers stroke fill"
-       id="path197"
-       d="m 11302.66,8717.7441 a 73.666168,82.874435 0 0 1 -73.624,82.8745 73.666168,82.874435 0 0 1 -73.708,-82.7812 73.666168,82.874435 0 0 1 73.542,-82.9676 73.666168,82.874435 0 0 1 73.79,82.6879 l -73.666,0.1864 z" /></g><g
-     id="g199"
-     transform="matrix(0.5640357,0.78199594,-0.80298925,0.55060875,4060.253,-4923.6453)"
-     style="fill:#000000;fill-opacity:1"><rect
-       style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:26.4583;stroke-linecap:round;stroke-linejoin:bevel;stroke-dasharray:none;stroke-opacity:1;paint-order:markers stroke fill"
-       id="rect197"
-       width="1017.2947"
-       height="147.33232"
-       x="-8773.8984"
-       y="11109.954"
-       transform="rotate(-90.295018)" /><path
-       style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:22.6738;stroke-linecap:round;stroke-linejoin:bevel;stroke-dasharray:none;stroke-opacity:1;paint-order:markers stroke fill"
-       id="path198"
-       d="m 11297.067,7702.1255 a 73.666168,82.874435 0 0 1 -73.625,82.8744 73.666168,82.874435 0 0 1 -73.708,-82.7812 73.666168,82.874435 0 0 1 73.542,-82.9675 73.666168,82.874435 0 0 1 73.79,82.6878 l -73.666,0.1865 z" /><path
-       style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:22.6738;stroke-linecap:round;stroke-linejoin:bevel;stroke-dasharray:none;stroke-opacity:1;paint-order:markers stroke fill"
-       id="path199"
-       d="m 11302.66,8717.7441 a 73.666168,82.874435 0 0 1 -73.624,82.8745 73.666168,82.874435 0 0 1 -73.708,-82.7812 73.666168,82.874435 0 0 1 73.542,-82.9676 73.666168,82.874435 0 0 1 73.79,82.6879 l -73.666,0.1864 z" /></g><g
-     id="g201"
-     transform="matrix(0.5640357,0.78199594,-0.80298925,0.55060875,4825.939,-6258.6563)"
-     style="fill:#000000;fill-opacity:1"><rect
-       style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:26.4583;stroke-linecap:round;stroke-linejoin:bevel;stroke-dasharray:none;stroke-opacity:1;paint-order:markers stroke fill"
-       id="rect199"
-       width="1017.2947"
-       height="147.33232"
-       x="-8773.8984"
-       y="11109.954"
-       transform="rotate(-90.295018)" /><path
-       style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:22.6738;stroke-linecap:round;stroke-linejoin:bevel;stroke-dasharray:none;stroke-opacity:1;paint-order:markers stroke fill"
-       id="path200"
-       d="m 11297.067,7702.1255 a 73.666168,82.874435 0 0 1 -73.625,82.8744 73.666168,82.874435 0 0 1 -73.708,-82.7812 73.666168,82.874435 0 0 1 73.542,-82.9675 73.666168,82.874435 0 0 1 73.79,82.6878 l -73.666,0.1865 z" /><path
-       style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:22.6738;stroke-linecap:round;stroke-linejoin:bevel;stroke-dasharray:none;stroke-opacity:1;paint-order:markers stroke fill"
-       id="path201"
-       d="m 11302.66,8717.7441 a 73.666168,82.874435 0 0 1 -73.624,82.8745 73.666168,82.874435 0 0 1 -73.708,-82.7812 73.666168,82.874435 0 0 1 73.542,-82.9676 73.666168,82.874435 0 0 1 73.79,82.6879 l -73.666,0.1864 z" /></g></g></svg>
+ </g>
+</svg>
