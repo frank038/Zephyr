@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 
-VERSION = "0.9.3"
+VERSION = "0.9.4"
 ENAME = "Zephyr"
 ESITE = "https://github.com/frank038/Zephyr"
 
@@ -532,7 +532,6 @@ class MainWindow(Adw.ApplicationWindow):
         _aboutdial.present(self)
 
 
-# class ScrolWin(Gtk.ScrolledWindow):
 class ScrolWin(Gtk.Box):
     def __init__(self, _parent, _gfile):
         super().__init__()
@@ -577,6 +576,12 @@ class ScrolWin(Gtk.Box):
         self.search_buffer = self.search_entry.get_buffer()
         self.match_start = -1
         self.match_end = -1
+        # sensitive/insensitive searching
+        self.chk_btn = Gtk.CheckButton.new_with_label(_lang.SEARCHCASE)
+        self.find_box.append(self.chk_btn)
+        # whole word searching
+        self.chk_btn_word = Gtk.CheckButton.new_with_label(_lang.SEARCHWORD)
+        self.find_box.append(self.chk_btn_word)
         #
         self.hl_all = Gtk.ToggleButton(label=_lang.HLALL)
         self.hl_all.connect("toggled", self.on_highlight_all)
@@ -688,13 +693,13 @@ class ScrolWin(Gtk.Box):
     
     def on_file_changed(self, file_monitor, file, other_file, event_type):
         if event_type == Gio.FileMonitorEvent.CHANGED:
-            AlDial(self_main, "File changed: {}".format(self._file))
+            AlDial(self_main, "{} {}".format(_lang.FILECHANGED, self._file))
             self.buffer.set_modified(True)
         elif event_type == Gio.FileMonitorEvent.RENAMED or event_type == Gio.FileMonitorEvent.MOVED:
-            AlDial(self_main, "File renamed: {}".format(self._file))
+            AlDial(self_main, "{} {}".format(_lang.FILERENAMED, self._file))
             self.buffer.set_modified(True)
         elif event_type == Gio.FileMonitorEvent.DELETED:
-            AlDial(self_main, "File deleted: {}".format(self._file))
+            AlDial(self_main, "{} {}".format(_lang.FILEDELETED, self._file))
             self.buffer.set_modified(True)
     
     def on_search_icon_pressed(self, _e, _pos):
@@ -719,27 +724,43 @@ class ScrolWin(Gtk.Box):
         self.search_and_mark(text_searched, start, None,  _d)
         
     def search_and_mark(self, text, start, end, _t):
+        SEARCH_CASE = Gtk.TextSearchFlags.TEXT_ONLY
+        if not self.chk_btn.get_active():
+            SEARCH_CASE |= Gtk.TextSearchFlags.CASE_INSENSITIVE
         if _t == 1:
-            match = start.forward_search(text, Gtk.TextSearchFlags.CASE_INSENSITIVE, None) # end) # useless?
+            match = start.forward_search(text, SEARCH_CASE, None)
         elif _t == -1:
-            match = start.backward_search(text, Gtk.TextSearchFlags.CASE_INSENSITIVE, None)
+            match = start.backward_search(text, SEARCH_CASE, None)
         if match == None and _t == 1:
             start = self.buffer.get_start_iter()
             end = self.buffer.get_end_iter()
-            match = start.forward_search(text, Gtk.TextSearchFlags.CASE_INSENSITIVE, None)
+            match = start.forward_search(text, SEARCH_CASE, None)
         elif match == None and _t == -1:
             start = self.buffer.get_end_iter()
-            match = start.backward_search(text, Gtk.TextSearchFlags.CASE_INSENSITIVE, None)
+            match = start.backward_search(text, SEARCH_CASE, None)
         if match is not None:
+            self.match_start, self.match_end = match
+            if self.chk_btn_word.get_active():
+                if self.match_start.starts_word() and self.match_end.ends_word():
+                    self.f_search_and_mark(self.match_start, self.match_end)
+                else:
+                    if _t == -1:
+                        _w = self.prev_btn
+                    elif _t == 1:
+                        _w = self.next_btn
+                    self.on_btn_search(_w, _t)
+            else:
+                self.f_search_and_mark(self.match_start, self.match_end)
+            
+    def f_search_and_mark(self, match_start, match_end):
             ### remove the tag before
             s_iter = self.buffer.get_iter_at_offset(0)
             e_iter = self.buffer.get_iter_at_offset(-1)
             self.buffer.remove_tag(self.tag_found, s_iter, e_iter)
             #
-            self.match_start, self.match_end = match
-            self.buffer.apply_tag(self.tag_found, self.match_start, self.match_end)
+            self.buffer.apply_tag(self.tag_found, match_start, match_end)
             # scroll the view
-            self.text_editor.scroll_to_iter(self.match_end, 0.2, False, 0, 0)
+            self.text_editor.scroll_to_iter(match_end, 0.2, False, 0, 0)
             
     def on_highlight_all(self, _w):
         text = self.search_buffer.get_text()
